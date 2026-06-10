@@ -13,7 +13,7 @@ import {general} from '../lib/General';
 
 
 test('TC_002_Add Emp',async({page})=>{
-    //test steps
+    //test steps data
     const gen = new general(page);
     await gen.openApplication();
     await gen.Login();

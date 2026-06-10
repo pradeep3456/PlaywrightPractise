@@ -4,7 +4,7 @@ export class global {
     {
     }
 
-    //TestData
+    //TestData data
     public url: string = 'https://ctcorphyd.com/SureshIT/login.php';
     public username : string = 'sureshit';
     public password : string = 'sureshit';
